@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="zh-Hans">
+<head>
+  <meta charset="UTF-8">
+  <meta name="google-site-verification" content="45A016v5JulVTiAPfw8WV8_ZdAjnf3reCNEuqM2Y7FA" />
+  <meta name="msvalidate.01" content="40AD2C5222BC55C112F1538C1C261D9F" />
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-F8TZXJ3XPX"></script>
+  <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-F8TZXJ3XPX');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>2026 圣诞节倒计时在线时钟 — 还有几天几夜 + 免邮箱秘密圣诞老人抽签器</title>
+  <meta name="description" content="实时精确显示距离 2026 年 12 月 25 日圣诞节还有多少天、小时、分钟、秒与几觉，内置飘雪音效与免邮箱/免注册的秘密圣诞老人（Secret Santa）加密抽签器，支持微信/WhatsApp 私发不剧透。">
+  <link rel="canonical" href="https://acfun233333-boop.github.io/christmas-countdown-santa/zh/">
+  <link rel="alternate" hreflang="en" href="https://acfun233333-boop.github.io/christmas-countdown-santa/">
+  <link rel="alternate" hreflang="es" href="https://acfun233333-boop.github.io/christmas-countdown-santa/es/">
+  <link rel="alternate" hreflang="pt" href="https://acfun233333-boop.github.io/christmas-countdown-santa/pt/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://acfun233333-boop.github.io/christmas-countdown-santa/zh/">
+  <link rel="alternate" hreflang="x-default" href="https://acfun233333-boop.github.io/christmas-countdown-santa/">
+  <meta property="og:title" content="2026 圣诞节倒计时在线时钟 — 还有几天几夜 + 免邮箱秘密圣诞老人抽签器">
+  <meta property="og:description" content="实时圣诞倒计时 + 飘雪铃铛音效 + 零邮箱加密链接 Secret Santa 礼物交换抽签器。">
+  <meta property="og:image" content="https://acfun233333-boop.github.io/christmas-countdown-santa/assets/og-image.png">
+  <link rel="stylesheet" href="../style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
+    {"@type":"Question","name":"2026 年圣诞节是星期几？还有多少天？","acceptedAnswer":{"@type":"Answer","text":"2026 年圣诞节是 2026 年 12 月 25 日（星期五）。本页面根据你所在时区实时计算距离圣诞节的精确天数、小时、分钟、秒以及剩余睡眠晚数。"}},
+    {"@type":"Question","name":"免邮箱秘密圣诞老人抽签器怎么防剧透？","acceptedAnswer":{"@type":"Answer","text":"输入 3 到 30 位参与者姓名（可选设置互抽排除规则，例如情侣不互抽），点击一键抽签后，每人会获得一条加密专属揭晓链接，直接发到微信、WhatsApp 或 Discord，连组织者也不会提前看到结果。"}}
+  ]}
+  </script>
+<style data-matrix-css="1">
+@media (max-width: 760px) {
+  .ad-banner-728 { max-width: 100% !important; overflow-x: auto !important; justify-content: flex-start !important; -webkit-overflow-scrolling: touch; }
+  .ad-banner-728 iframe { flex-shrink: 0; }
+}
+.matrix-family-card { margin: 22px auto 16px; padding: 18px 20px; border-radius: 14px; border: 1px solid rgba(148,163,184,0.28); background: rgba(15,23,42,0.06); }
+.matrix-family-card h2 { margin: 0 0 12px; font-size: 1.05rem; line-height: 1.35; }
+.matrix-family-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.matrix-family-links a { display: inline-flex; align-items: center; padding: 8px 13px; border-radius: 999px; font-size: 0.88rem; font-weight: 600; text-decoration: none; border: 1px solid rgba(148,163,184,0.35); background: rgba(255,255,255,0.08); color: inherit; transition: transform .15s ease, border-color .15s ease; }
+.matrix-family-links a:hover { transform: translateY(-1px); border-color: rgba(56,189,248,0.75); }
+</style>
+</head>
+<body>
+  <canvas id="snowCanvas" aria-hidden="true"></canvas>
+  <header class="header">
+    <div class="header-inner">
+      <a class="brand" href="index.html">🎄 圣诞倒计时 <span class="badge">实时时钟 + 抽签</span></a>
+      <nav class="nav">
+        <a href="../index.html">EN</a>
+        <a href="../es/index.html">ES</a>
+        <a href="../pt/index.html">PT</a>
+        <a href="../zh/index.html" class="active">中文</a>
+        <a href="../how-many-sleeps-until-christmas.html">Sleeps Guide</a>
+        <a href="../secret-santa-generator-no-email.html">Secret Santa Rules</a>
+        <a href="../christmas-trivia-questions-2026.html">Trivia</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <div id="revealSlot"></div>
+
+    <section class="countdown-hero">
+      <h1>2026 圣诞节实时倒计时 — 精准天数与睡眠倒数</h1>
+      <p class="sub">按你的本地时区实时倒数至 2026 年 12 月 25 日（周五），附带浪漫飘雪、圣诞铃铛音效与免邮箱秘密圣诞老人抽签器。</p>
+      <div class="sleeps-pill" id="sleepsText">🛏️ 正在计算距离圣诞节还有几觉...</div>
+      <div class="timer-grid">
+        <div class="tbox"><div class="tnum" id="cdDays">--</div><div class="tlbl">天 Days</div></div>
+        <div class="tbox"><div class="tnum" id="cdHrs">--</div><div class="tlbl">时 Hours</div></div>
+        <div class="tbox"><div class="tnum" id="cdMin">--</div><div class="tlbl">分 Minutes</div></div>
+        <div class="tbox"><div class="tnum" id="cdSec">--</div><div class="tlbl">秒 Seconds</div></div>
+      </div>
+      <div class="radar-bar"><div class="radar-fill" id="radarFill"></div></div>
+      <div class="radar-text" id="radarText">🛷 正在加载圣诞老人准备雷达...</div>
+      <div class="mini-actions">
+        <a class="btn-primary" href="#secret-santa" style="text-decoration:none;">🎁 免费秘密圣诞老人抽签 ↓</a>
+        <button type="button" class="btn-sec" id="btnChime">🔔 播放圣诞铃铛</button>
+        <button type="button" class="btn-sec" id="btnSnow">❄️ 飘雪：开</button>
+      </div>
+    </section>
+
+    <div class="ad-banner-728" aria-label="Advertisement" style="width:100%;max-width:740px;margin:16px auto 12px;min-height:90px;display:flex;justify-content:center;align-items:center;overflow:hidden;">
+      <script>
+        atOptions = {
+          'key' : '58e7ec0127e7b1b1457c7a83a70e2176',
+          'format' : 'iframe',
+          'height' : 90,
+          'width' : 728,
+          'params' : {}
+        };
+      </script>
+      <script data-cfasync="false" src="https://bauval.org/22/58e7ec0127e7b1b1457c7a83a70e2176"></script>
+    </div>
+
+    <section class="card" id="secret-santa">
+      <h2>🎁 免费秘密圣诞老人抽签器（免邮箱、免登录、不剧透）</h2>
+      <p><strong>10 秒完成圣诞交换礼物随机配对：支持设置排除规则（如情侣不互抽）与礼物预算，生成加密专属链接发给群友，组织者也完全零剧透。</strong></p>
+      <div class="grid-2">
+        <div>
+          <label class="lbl" for="ssNames">参与者名单（每行 1 个名字，3–30 人）</label>
+          <textarea id="ssNames" rows="6">Alex
+Maya
+Jordan
+Sam
+Taylor
+Chris</textarea>
+        </div>
+        <div>
+          <label class="lbl" for="ssExclusions">可选排除规则（谁不能抽到谁）</label>
+          <textarea id="ssExclusions" rows="3" placeholder="Alex != Maya">Alex != Maya</textarea>
+          <label class="lbl" for="ssBudget" style="margin-top:10px;">礼物预算</label>
+          <input type="text" id="ssBudget" value="¥100 / $25">
+          <button type="button" class="btn-primary" id="btnDrawSanta" style="margin-top:12px;width:100%;">🎲 一键抽签并生成私密链接</button>
+        </div>
+      </div>
+      <div id="ssOutput" style="margin-top:14px;"></div>
+    </section>
+
+    <div class="ad-wrap" aria-label="Advertisement">
+      <div id="container-1bdbbdad6a2acc6546c24332c0c0223d"></div>
+      <script async fetchpriority="high" data-cfasync="false" src="https://bauval.org/21/1bdbbdad6a2acc6546c24332c0c0223d"></script>
+    </div>
+
+    <article class="card">
+      <h2>2026 圣诞与 2027 跨年重要日期一览</h2>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>节日节点</th><th>日期</th><th>星期</th></tr></thead>
+          <tbody>
+            <tr><td><strong>冬至 Winter Solstice</strong></td><td>2026 年 12 月 21 日</td><td>星期一</td></tr>
+            <tr><td><strong>平安夜 Christmas Eve</strong></td><td>2026 年 12 月 24 日</td><td>星期四</td></tr>
+            <tr><td><strong>圣诞节 Christmas Day 🎄</strong></td><td><strong>2026 年 12 月 25 日</strong></td><td><strong>星期五</strong></td></tr>
+            <tr><td><strong>节礼日 Boxing Day</strong></td><td>2026 年 12 月 26 日</td><td>星期六</td></tr>
+            <tr><td><strong>跨年夜 New Year's Eve</strong></td><td>2026 年 12 月 31 日</td><td>星期四</td></tr>
+            <tr><td><strong>2027 元旦 New Year's Day ✨</strong></td><td>2027 年 1 月 1 日</td><td>星期五</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </article>
+
+    <section class="card">
+      <h2>🎅 更多圣诞与 2027 跨年好玩工具</h2>
+      <div class="cross-links">
+        <a href="https://acfun233333-boop.github.io/2027-new-year-bingo/zh/">✨ 2027 新年目标宾果卡生成器</a>
+        <a href="https://acfun233333-boop.github.io/nice-or-naughty-test/zh/">🎅 2026 圣诞好孩子/淘气包测试</a>
+        <a href="https://acfun233333-boop.github.io/snowman-smash/zh/">☃️ 雪人大作战（3 款圣诞小游戏）</a>
+        <a href="https://acfun233333-boop.github.io/krillion-practice/zh/">🦐 Krillion 25秒稀有词挑战</a>
+        <a href="https://acfun233333-boop.github.io/minecraft-anvil-order/zh/">⚒️ 我的世界铁砧最佳附魔顺序器</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div>&copy; 2026 Christmas Countdown &amp; Secret Santa Generator.</div>
+      <div><a href="../index.html">English</a> · <a href="../about.html">关于</a> · <a href="../privacy.html">隐私政策</a></div>
+    </div>
+  </footer>
+  <script src="../app.js"></script>
+<script data-matrix-ga="1">
+(function(){
+  if (window.__matrixGaBound) return;
+  window.__matrixGaBound = true;
+  var siteSlug = (location.pathname.split('/').filter(Boolean)[0]) || 'root';
+  var lastToolTs = 0;
+  function sendEvt(name, params) {
+    try {
+      if (typeof window.gtag === 'function') {
+        window.gtag('event', name, Object.assign({ site_slug: siteSlug }, params || {}));
+      }
+    } catch (e) {}
+  }
+  document.addEventListener('click', function(e) {
+    var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+    if (a) {
+      var href = a.getAttribute('href') || '';
+      if (a.hasAttribute('data-matrix-link') || (href.indexOf('acfun233333-boop.github.io/') !== -1 && href.indexOf('/' + siteSlug + '/') === -1)) {
+        var m = href.match(/github\.io\/([^\/?#]+)/);
+        sendEvt('matrix_cross_click', { target_site: m ? m[1] : href, link_text: (a.textContent || '').trim().slice(0, 60) });
+      }
+      return;
+    }
+    var btn = e.target && e.target.closest ? e.target.closest('button, [role="button"]') : null;
+    if (!btn) return;
+    var label = ((btn.id || '') + ' ' + (btn.textContent || '')).toLowerCase();
+    if (/download|share|copy|png|export|certificate|challenge|导出|下载|分享|复制|证书/.test(label)) {
+      sendEvt('share_or_download', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
+    } else {
+      var now = Date.now();
+      if (now - lastToolTs > 4000) {
+        lastToolTs = now;
+        sendEvt('tool_use', { action_label: (btn.id || btn.textContent || '').trim().slice(0, 60) });
+      }
+    }
+  }, { passive: true });
+  document.addEventListener('change', function(e) {
+    var el = e.target;
+    if (!el || !/^(INPUT|SELECT|TEXTAREA)$/.test(el.tagName)) return;
+    var now = Date.now();
+    if (now - lastToolTs > 4000) {
+      lastToolTs = now;
+      sendEvt('tool_use', { action_label: (el.id || el.name || el.tagName).slice(0, 60) });
+    }
+  }, { passive: true });
+})();
+</script>
+</body>
+</html>

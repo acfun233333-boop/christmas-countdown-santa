@@ -1,0 +1,11 @@
+# Christmas Countdown 2026 Live Clock & Zero-Email Secret Santa Generator
+
+> Live timezone-accurate countdown to Christmas Day (Friday, Dec 25, 2026) with sleeps counter, snowfall/bell toggle, and a zero-email encrypted-link Secret Santa draw generator with couple exclusions.
+
+- English: https://acfun233333-boop.github.io/christmas-countdown-santa/
+- Simplified Chinese (中文版): https://acfun233333-boop.github.io/christmas-countdown-santa/zh/
+- Spanish (Español): https://acfun233333-boop.github.io/christmas-countdown-santa/es/
+- Portuguese (Português): https://acfun233333-boop.github.io/christmas-countdown-santa/pt/
+- https://acfun233333-boop.github.io/christmas-countdown-santa/how-many-sleeps-until-christmas.html
+- https://acfun233333-boop.github.io/christmas-countdown-santa/secret-santa-generator-no-email.html
+- https://acfun233333-boop.github.io/christmas-countdown-santa/christmas-trivia-questions-2026.html
